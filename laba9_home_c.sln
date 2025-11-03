@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36511.14 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "laba9_home_c", "laba9_home_c.csproj", "{2C17ADED-2B62-4DED-A303-78F197AF415D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MathLibrary", "..\MathLibrary\MathLibrary.csproj", "{4E3FF7AC-07EF-41F2-97EC-11B33B7634BE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Html", "..\Html\Html.csproj", "{ECB931CF-35EC-495B-AF54-53BA6D38A912}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2C17ADED-2B62-4DED-A303-78F197AF415D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2C17ADED-2B62-4DED-A303-78F197AF415D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2C17ADED-2B62-4DED-A303-78F197AF415D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2C17ADED-2B62-4DED-A303-78F197AF415D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4E3FF7AC-07EF-41F2-97EC-11B33B7634BE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4E3FF7AC-07EF-41F2-97EC-11B33B7634BE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4E3FF7AC-07EF-41F2-97EC-11B33B7634BE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4E3FF7AC-07EF-41F2-97EC-11B33B7634BE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{ECB931CF-35EC-495B-AF54-53BA6D38A912}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ECB931CF-35EC-495B-AF54-53BA6D38A912}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ECB931CF-35EC-495B-AF54-53BA6D38A912}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ECB931CF-35EC-495B-AF54-53BA6D38A912}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A6F6E21E-1C30-4D72-BAC3-B47651007BCA}
+	EndGlobalSection
+EndGlobal
